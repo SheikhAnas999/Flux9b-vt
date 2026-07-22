@@ -3,10 +3,10 @@
 #
 # Prerequisites (do these in the RunPod web console before running this):
 #   1. Create/attach a Network Volume, mounted at /workspace.
-#   2. Put the FluxRt_9B repo at /workspace/FluxRt_9B (git clone or upload+unzip).
+#   2. Put the Flux9b-vt repo at /workspace/Flux9b-vt (git clone or upload+unzip).
 #
 # Usage (from an SSH session into the pod):
-#   cd /workspace/FluxRt_9B
+#   cd /workspace/Flux9b-vt
 #   bash runpod/01_setup_env.sh
 #
 # Safe to re-run — every step is idempotent.
@@ -14,7 +14,7 @@
 set -euo pipefail
 
 WEIGHTS_DIR="/workspace/weights"
-APP_DIR="/workspace/FluxRt_9B"
+APP_DIR="/workspace/Flux9b-vt"
 VENV_DIR="/workspace/venv"
 
 GREEN='\033[0;32m'; NC='\033[0m'

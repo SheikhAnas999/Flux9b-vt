@@ -35,17 +35,17 @@ From the pod terminal:
 
 ```bash
 cd /workspace
-git clone https://github.com/SheikhAnas999/FluxRt_9B.git FluxRt_9B
+git clone https://github.com/SheikhAnas999/Flux9b-vt
 ```
 
 (Or `scp`/upload this modified copy — the important part is that
 `runpod/`, `configs/runpod_config.json`, and the updated `client/index.html`
-from this session end up under `/workspace/FluxRt_9B`.)
+from this session end up under `/workspace/Flux9b-vt`.)
 
 ## 3. One-time environment setup
 
 ```bash
-cd /workspace/FluxRt_9B
+cd /workspace/Flux9b-vt
 bash runpod/01_setup_env.sh
 ```
 
@@ -70,7 +70,7 @@ only needs to happen once, ever (not on every pod restart).
 
 ```bash
 source /workspace/venv/bin/activate
-cd /workspace/FluxRt_9B
+cd /workspace/Flux9b-vt
 python runpod/server.py
 ```
 
@@ -104,7 +104,7 @@ inside `tmux` so closing your terminal doesn't kill the process:
 
 ```bash
 tmux new -s fluxrt
-source /workspace/venv/bin/activate && cd /workspace/FluxRt_9B && python runpod/server.py
+source /workspace/venv/bin/activate && cd /workspace/Flux9b-vt && python runpod/server.py
 # Ctrl+B, D to detach; `tmux attach -t fluxrt` to come back
 ```
 

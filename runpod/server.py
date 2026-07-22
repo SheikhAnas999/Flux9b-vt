@@ -23,7 +23,7 @@ import sys
 import time
 
 WEIGHTS_DIR = "/workspace/weights"
-APP_DIR = "/workspace/FluxRt_9B"
+APP_DIR = "/workspace/Flux9b-vt"
 CONFIG_PATH = f"{APP_DIR}/configs/runpod_config.json"
 
 # fluxrt isn't pip-installed (no pyproject.toml ships in this repo) -- add
